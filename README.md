@@ -69,6 +69,7 @@
 ## Tools
 
 - [LoRaWAN node simulator](https://github.com/kartben/lorawan-node-simulator)
+- [Antenna Selection Calculator](https://www.rfelement.com/antenna-selector.html) - Sizes the required antenna gain from a link budget, then returns matching antennas. Free web tool by RF element (commercial site, free to use).
 
 
 ## Troubleshooting
